@@ -162,4 +162,3 @@ These results use generated data. Accuracy on real customer data may be lower.
 - Zarish Shahzad
 - Noor Ul Eman
 
-**Instructor:** Mr. Nafees Ahmad
